@@ -1,0 +1,176 @@
+date,jurisdiction,holiday_name,is_national,state_code
+2016-01-01,BR,Confraternização Universal,True,
+2016-01-04,RO,Criação do Estado,False,RO
+2016-01-23,AC,Dia do Evangélico,False,AC
+2016-01-25,São Paulo Capital,Aniversário da Cidade de São Paulo,False,
+2016-02-09,RJ,Carnaval,False,RJ
+2016-03-06,PE,Revolução Pernambucana de 1817,False,PE
+2016-03-11,AC,Dia Internacional da Mulher,False,AC
+2016-03-18,TO,Dia da Autonomia,False,TO
+2016-03-19,AP,São José,False,AP
+2016-03-19,CE,São José,False,CE
+2016-03-25,BR,Sexta-feira Santa,True,
+2016-04-21,BR,Tiradentes,True,
+2016-04-23,RJ,São Jorge,False,RJ
+2016-05-01,BR,Dia do Trabalhador,True,
+2016-05-26,São Paulo Capital,Corpus Christi,False,
+2016-06-15,AC,Aniversário do Acre,False,AC
+2016-06-18,RO,Dia do Evangélico,False,RO
+2016-06-24,AL,São João,False,AL
+2016-06-29,AL,São Pedro,False,AL
+2016-07-02,BA,Independência da Bahia,False,BA
+2016-07-08,SE,Emancipação política de Sergipe,False,SE
+2016-07-09,SP,Revolução Constitucionalista,False,SP
+2016-07-09,São Paulo Capital,Revolução Constitucionalista,False,
+2016-07-25,AP,São Tiago,False,AP
+2016-07-26,GO,Fundação da cidade de Goiás,False,GO
+2016-07-28,MA,Adesão do Maranhão à independência do Brasil,False,MA
+2016-08-05,PB,Fundação do Estado,False,PB
+2016-08-07,RN,Dia do Rio Grande do Norte,False,RN
+2016-08-14,SC,Dia do Estado de Santa Catarina,False,SC
+2016-08-15,CE,Nossa Senhora da Assunção,False,CE
+2016-08-15,PA,Adesão do Grão-Pará à independência do Brasil,False,PA
+2016-09-05,AC,Dia da Amazônia,False,AC
+2016-09-05,AM,Elevação do Amazonas à categoria de província,False,AM
+2016-09-07,BR,Independência do Brasil,True,
+2016-09-08,TO,Nossa Senhora da Natividade,False,TO
+2016-09-13,AP,Criação do Território Federal,False,AP
+2016-09-16,AL,Emancipação Política de Alagoas,False,AL
+2016-09-20,RS,Dia do Gaúcho,False,RS
+2016-10-03,RN,Mártires de Cunhaú e Uruaçu,False,RN
+2016-10-05,RR,Criação do Estado,False,RR
+2016-10-05,TO,Criação do Estado,False,TO
+2016-10-11,MS,Criação do Estado,False,MS
+2016-10-12,BR,Nossa Senhora Aparecida,True,
+2016-10-19,PI,Dia do Piauí,False,PI
+2016-10-24,GO,Pedra fundamental de Goiânia,False,GO
+2016-11-02,BR,Finados,True,
+2016-11-15,BR,Proclamação da República,True,
+2016-11-18,AC,Assinatura do Tratado de Petrópolis,False,AC
+2016-11-20,AL,Consciência Negra,False,AL
+2016-11-20,AM,Consciência Negra,False,AM
+2016-11-20,AP,Consciência Negra,False,AP
+2016-11-20,MT,Consciência Negra,False,MT
+2016-11-20,RJ,Consciência Negra,False,RJ
+2016-11-20,São Paulo Capital,Consciência Negra,False,
+2016-11-27,SC,Dia de Santa Catarina de Alexandria,False,SC
+2016-11-30,AL,Dia do Evangélico,False,AL
+2016-11-30,DF,Dia do Evangélico,False,DF
+2016-12-25,BR,Natal,True,
+2017-01-01,BR,Confraternização Universal,True,
+2017-01-04,RO,Criação do Estado,False,RO
+2017-01-23,AC,Dia do Evangélico,False,AC
+2017-01-25,São Paulo Capital,Aniversário da Cidade de São Paulo,False,
+2017-02-28,RJ,Carnaval,False,RJ
+2017-03-05,PE,Revolução Pernambucana de 1817,False,PE
+2017-03-10,AC,Dia Internacional da Mulher,False,AC
+2017-03-18,TO,Dia da Autonomia,False,TO
+2017-03-19,AP,São José,False,AP
+2017-03-19,CE,São José,False,CE
+2017-03-25,CE,Abolição da escravidão no Ceará,False,CE
+2017-04-14,BR,Sexta-feira Santa,True,
+2017-04-21,BR,Tiradentes,True,
+2017-04-23,RJ,São Jorge,False,RJ
+2017-05-01,BR,Dia do Trabalhador,True,
+2017-06-15,AC,Aniversário do Acre,False,AC
+2017-06-15,São Paulo Capital,Corpus Christi,False,
+2017-06-18,RO,Dia do Evangélico,False,RO
+2017-06-24,AL,São João,False,AL
+2017-06-29,AL,São Pedro,False,AL
+2017-07-02,BA,Independência da Bahia,False,BA
+2017-07-08,SE,Emancipação política de Sergipe,False,SE
+2017-07-09,SP,Revolução Constitucionalista,False,SP
+2017-07-09,São Paulo Capital,Revolução Constitucionalista,False,
+2017-07-25,AP,São Tiago,False,AP
+2017-07-26,GO,Fundação da cidade de Goiás,False,GO
+2017-07-28,MA,Adesão do Maranhão à independência do Brasil,False,MA
+2017-08-05,PB,Fundação do Estado,False,PB
+2017-08-07,RN,Dia do Rio Grande do Norte,False,RN
+2017-08-13,SC,Dia do Estado de Santa Catarina,False,SC
+2017-08-15,CE,Nossa Senhora da Assunção,False,CE
+2017-08-15,PA,Adesão do Grão-Pará à independência do Brasil,False,PA
+2017-09-05,AM,Elevação do Amazonas à categoria de província,False,AM
+2017-09-07,BR,Independência do Brasil,True,
+2017-09-08,AC,Dia da Amazônia,False,AC
+2017-09-08,TO,Nossa Senhora da Natividade,False,TO
+2017-09-13,AP,Criação do Território Federal,False,AP
+2017-09-16,AL,Emancipação Política de Alagoas,False,AL
+2017-09-20,RS,Dia do Gaúcho,False,RS
+2017-10-03,RN,Mártires de Cunhaú e Uruaçu,False,RN
+2017-10-05,RR,Criação do Estado,False,RR
+2017-10-05,TO,Criação do Estado,False,TO
+2017-10-11,MS,Criação do Estado,False,MS
+2017-10-12,BR,Nossa Senhora Aparecida,True,
+2017-10-19,PI,Dia do Piauí,False,PI
+2017-10-24,GO,Pedra fundamental de Goiânia,False,GO
+2017-11-02,BR,Finados,True,
+2017-11-15,BR,Proclamação da República,True,
+2017-11-17,AC,Assinatura do Tratado de Petrópolis,False,AC
+2017-11-20,AL,Consciência Negra,False,AL
+2017-11-20,AM,Consciência Negra,False,AM
+2017-11-20,AP,Consciência Negra,False,AP
+2017-11-20,MT,Consciência Negra,False,MT
+2017-11-20,RJ,Consciência Negra,False,RJ
+2017-11-20,São Paulo Capital,Consciência Negra,False,
+2017-11-26,SC,Dia de Santa Catarina de Alexandria,False,SC
+2017-11-30,AL,Dia do Evangélico,False,AL
+2017-11-30,DF,Dia do Evangélico,False,DF
+2017-12-25,BR,Natal,True,
+2018-01-01,BR,Confraternização Universal,True,
+2018-01-04,RO,Criação do Estado,False,RO
+2018-01-25,São Paulo Capital,Aniversário da Cidade de São Paulo,False,
+2018-01-26,AC,Dia do Evangélico,False,AC
+2018-02-13,RJ,Carnaval,False,RJ
+2018-03-06,PE,Revolução Pernambucana de 1817,False,PE
+2018-03-09,AC,Dia Internacional da Mulher,False,AC
+2018-03-18,TO,Dia da Autonomia,False,TO
+2018-03-19,AP,São José,False,AP
+2018-03-19,CE,São José,False,CE
+2018-03-25,CE,Abolição da escravidão no Ceará,False,CE
+2018-03-30,BR,Sexta-feira Santa,True,
+2018-04-21,BR,Tiradentes,True,
+2018-04-23,RJ,São Jorge,False,RJ
+2018-05-01,BR,Dia do Trabalhador,True,
+2018-05-31,São Paulo Capital,Corpus Christi,False,
+2018-06-15,AC,Aniversário do Acre,False,AC
+2018-06-18,RO,Dia do Evangélico,False,RO
+2018-06-24,AL,São João,False,AL
+2018-06-29,AL,São Pedro,False,AL
+2018-07-02,BA,Independência da Bahia,False,BA
+2018-07-08,SE,Emancipação política de Sergipe,False,SE
+2018-07-09,SP,Revolução Constitucionalista,False,SP
+2018-07-09,São Paulo Capital,Revolução Constitucionalista,False,
+2018-07-25,AP,São Tiago,False,AP
+2018-07-26,GO,Fundação da cidade de Goiás,False,GO
+2018-07-28,MA,Adesão do Maranhão à independência do Brasil,False,MA
+2018-08-05,PB,Fundação do Estado,False,PB
+2018-08-07,RN,Dia do Rio Grande do Norte,False,RN
+2018-08-12,SC,Dia do Estado de Santa Catarina,False,SC
+2018-08-15,CE,Nossa Senhora da Assunção,False,CE
+2018-08-15,PA,Adesão do Grão-Pará à independência do Brasil,False,PA
+2018-09-05,AM,Elevação do Amazonas à categoria de província,False,AM
+2018-09-07,BR,Independência do Brasil,True,
+2018-09-08,TO,Nossa Senhora da Natividade,False,TO
+2018-09-13,AP,Criação do Território Federal,False,AP
+2018-09-16,AL,Emancipação Política de Alagoas,False,AL
+2018-09-20,RS,Dia do Gaúcho,False,RS
+2018-10-03,RN,Mártires de Cunhaú e Uruaçu,False,RN
+2018-10-05,RR,Criação do Estado,False,RR
+2018-10-05,TO,Criação do Estado,False,TO
+2018-10-11,MS,Criação do Estado,False,MS
+2018-10-12,BR,Nossa Senhora Aparecida,True,
+2018-10-19,PI,Dia do Piauí,False,PI
+2018-10-24,GO,Pedra fundamental de Goiânia,False,GO
+2018-11-02,BR,Finados,True,
+2018-11-15,BR,Proclamação da República,True,
+2018-11-17,AC,Assinatura do Tratado de Petrópolis,False,AC
+2018-11-20,AL,Consciência Negra,False,AL
+2018-11-20,AM,Consciência Negra,False,AM
+2018-11-20,AP,Consciência Negra,False,AP
+2018-11-20,MT,Consciência Negra,False,MT
+2018-11-20,RJ,Consciência Negra,False,RJ
+2018-11-20,São Paulo Capital,Consciência Negra,False,
+2018-11-25,SC,Dia de Santa Catarina de Alexandria,False,SC
+2018-11-30,AL,Dia do Evangélico,False,AL
+2018-11-30,DF,Dia do Evangélico,False,DF
+2018-12-25,BR,Natal,True,
