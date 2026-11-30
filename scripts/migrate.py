@@ -187,8 +187,10 @@ reviews['order_key'] = reviews['order_id'].map(order_key)
 reviews['creation_date_key'] = date_key(reviews['creation_ts'])
 reviews['response_hours'] = ((reviews['answer_ts'] - reviews['creation_ts']).dt.total_seconds() / 3600).round(2)
 reviews['has_comment'] = reviews['review_comment_message'].notna()
+reviews['comment_title'] = reviews['review_comment_title']
+reviews['comment_message'] = reviews['review_comment_message']
 save(reviews[['review_key', 'review_id', 'order_key', 'creation_date_key', 'review_score',
-              'creation_ts', 'answer_ts', 'response_hours', 'has_comment']], 'fact_reviews')
+              'comment_title', 'comment_message', 'creation_ts', 'answer_ts', 'response_hours', 'has_comment']], 'fact_reviews')
 
 
 funnel = leads.merge(deals, on='mql_id', how='left')

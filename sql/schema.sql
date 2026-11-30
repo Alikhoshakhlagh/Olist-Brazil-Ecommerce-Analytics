@@ -58,6 +58,8 @@ CREATE TABLE `fact_reviews` (
   `order_key` int NOT NULL,
   `creation_date_key` int,
   `review_score` tinyint NOT NULL,
+  `comment_title` varchar(50),
+  `comment_message` text,
   `creation_ts` datetime,
   `answer_ts` datetime,
   `response_hours` decimal(8,2),
