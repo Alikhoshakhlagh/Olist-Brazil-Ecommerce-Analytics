@@ -145,6 +145,8 @@ orders['delivery_days'] = ((orders['delivered_ts'] - orders['purchase_ts']).dt.t
 orders['delay_days'] = (orders['delivered_ts'].dt.normalize() - orders['estimated_ts']).dt.days.astype('Int64')
 orders['is_late'] = orders['delay_days'] > 0
 orders['has_temporal_anomaly'] = ((orders['approved_ts'] < orders['purchase_ts'])
+                                  | (orders['carrier_ts'] < orders['approved_ts'])
+                                  | (orders['delivered_ts'] < orders['carrier_ts'])
                                   | (orders['carrier_ts'] < orders['purchase_ts'])
                                   | (orders['delivered_ts'] < orders['purchase_ts']))
 save(orders[['order_key', 'order_id', 'customer_key', 'geography_key', 'purchase_date_key',
