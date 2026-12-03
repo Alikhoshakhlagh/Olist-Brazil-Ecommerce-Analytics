@@ -16,3 +16,4 @@ nltk
 jupyter
 nbstripout
 nbmerge
+geopandas
