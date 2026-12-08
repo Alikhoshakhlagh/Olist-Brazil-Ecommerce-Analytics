@@ -169,16 +169,6 @@ CREATE TABLE `fact_seller_funnel` (
   PRIMARY KEY (`funnel_key`)
 );
 
-CREATE TABLE `ref_state_socioeconomic` (
-  `state_code` char(2) NOT NULL,
-  `year` smallint NOT NULL,
-  `population` int,
-  `gdp_per_capita` decimal(10,2),
-  `income_per_capita` decimal(10,2),
-  `hdi` decimal(4,3),
-  PRIMARY KEY (`state_code`, `year`)
-);
-
 CREATE UNIQUE INDEX `fact_order_items_order_key_order_item_id_uq` ON `fact_order_items` (`order_key`, `order_item_id`);
 CREATE UNIQUE INDEX `fact_payments_order_key_payment_sequential_uq` ON `fact_payments` (`order_key`, `payment_sequential`);
 CREATE UNIQUE INDEX `fact_reviews_review_id_order_key_uq` ON `fact_reviews` (`review_id`, `order_key`);
@@ -197,7 +187,6 @@ ALTER TABLE `fact_reviews` ADD CONSTRAINT `fk_fact_reviews_order_key` FOREIGN KE
 ALTER TABLE `fact_reviews` ADD CONSTRAINT `fk_fact_reviews_creation_date_key` FOREIGN KEY (`creation_date_key`) REFERENCES `dim_date` (`date_key`);
 ALTER TABLE `dim_seller` ADD CONSTRAINT `fk_dim_seller_geography_key` FOREIGN KEY (`geography_key`) REFERENCES `dim_geography` (`geography_key`);
 ALTER TABLE `dim_geography` ADD CONSTRAINT `fk_dim_geography_state` FOREIGN KEY (`state`) REFERENCES `dim_state` (`state_code`);
-ALTER TABLE `ref_state_socioeconomic` ADD CONSTRAINT `fk_ref_state_socioeconomic_state_code` FOREIGN KEY (`state_code`) REFERENCES `dim_state` (`state_code`);
 ALTER TABLE `ref_holidays` ADD CONSTRAINT `fk_ref_holidays_date_key` FOREIGN KEY (`date_key`) REFERENCES `dim_date` (`date_key`);
 ALTER TABLE `ref_holidays` ADD CONSTRAINT `fk_ref_holidays_state_code` FOREIGN KEY (`state_code`) REFERENCES `dim_state` (`state_code`);
 ALTER TABLE `fact_seller_funnel` ADD CONSTRAINT `fk_fact_seller_funnel_first_contact_date_key` FOREIGN KEY (`first_contact_date_key`) REFERENCES `dim_date` (`date_key`);
