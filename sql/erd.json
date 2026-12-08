@@ -1,0 +1,1187 @@
+{
+  "format": "erd-editor",
+  "version": 1,
+  "meta": {
+    "name": "Olist Star Schema",
+    "dbType": "mysql"
+  },
+  "tables": [
+    {
+      "id": "t_lfxctncs",
+      "name": "fact_orders",
+      "x": 794.3669534523942,
+      "y": 51.394503390931476,
+      "columns": [
+        {
+          "id": "c_bpcdp3ei",
+          "name": "order_key",
+          "type": "int",
+          "pk": true,
+          "notNull": true
+        },
+        {
+          "id": "c_w8uo9b4k",
+          "name": "order_id",
+          "type": "char(32)",
+          "unique": true,
+          "notNull": true
+        },
+        {
+          "id": "c_fel3guxn",
+          "name": "customer_key",
+          "type": "int",
+          "notNull": true
+        },
+        {
+          "id": "c_tcchyplv",
+          "name": "geography_key",
+          "type": "int"
+        },
+        {
+          "id": "c_qk2zius5",
+          "name": "purchase_date_key",
+          "type": "int",
+          "notNull": true
+        },
+        {
+          "id": "c_0k9ep1fr",
+          "name": "delivered_date_key",
+          "type": "int"
+        },
+        {
+          "id": "c_by1u5lzv",
+          "name": "estimated_date_key",
+          "type": "int"
+        },
+        {
+          "id": "c_uq48rxcz",
+          "name": "order_status",
+          "type": "varchar(12)",
+          "notNull": true
+        },
+        {
+          "id": "c_x93knyaq",
+          "name": "purchase_ts",
+          "type": "datetime",
+          "notNull": true
+        },
+        {
+          "id": "c_gec1eio5",
+          "name": "approved_ts",
+          "type": "datetime"
+        },
+        {
+          "id": "c_cqt535ko",
+          "name": "carrier_ts",
+          "type": "datetime"
+        },
+        {
+          "id": "c_m58fgiir",
+          "name": "delivered_ts",
+          "type": "datetime"
+        },
+        {
+          "id": "c_vjapnu8y",
+          "name": "estimated_ts",
+          "type": "datetime"
+        },
+        {
+          "id": "c_swyb6252",
+          "name": "item_count",
+          "type": "tinyint"
+        },
+        {
+          "id": "c_oodwcchf",
+          "name": "merchandise_value",
+          "type": "decimal(10,2)"
+        },
+        {
+          "id": "c_mbafdna5",
+          "name": "freight_value",
+          "type": "decimal(10,2)"
+        },
+        {
+          "id": "c_wfjmne49",
+          "name": "payment_value",
+          "type": "decimal(10,2)"
+        },
+        {
+          "id": "c_qrddmj3f",
+          "name": "approval_hours",
+          "type": "decimal(8,2)"
+        },
+        {
+          "id": "c_a8tftat9",
+          "name": "delivery_days",
+          "type": "decimal(6,2)"
+        },
+        {
+          "id": "c_5zjng1t2",
+          "name": "delay_days",
+          "type": "smallint"
+        },
+        {
+          "id": "c_li394330",
+          "name": "is_late",
+          "type": "boolean"
+        },
+        {
+          "id": "c_ismbbkjy",
+          "name": "has_temporal_anomaly",
+          "type": "boolean"
+        }
+      ]
+    },
+    {
+      "id": "t_8q798nhi",
+      "name": "fact_order_items",
+      "x": 1157.3577478418167,
+      "y": 115.7981454992456,
+      "columns": [
+        {
+          "id": "c_hhw64rx2",
+          "name": "item_key",
+          "type": "int",
+          "pk": true,
+          "notNull": true
+        },
+        {
+          "id": "c_dx621rg2",
+          "name": "order_key",
+          "type": "int",
+          "notNull": true
+        },
+        {
+          "id": "c_l28oo80g",
+          "name": "order_item_id",
+          "type": "tinyint",
+          "notNull": true
+        },
+        {
+          "id": "c_ef63f39x",
+          "name": "product_key",
+          "type": "int",
+          "notNull": true
+        },
+        {
+          "id": "c_mtea8xs7",
+          "name": "seller_key",
+          "type": "int",
+          "notNull": true
+        },
+        {
+          "id": "c_p53hjkiv",
+          "name": "shipping_limit_date_key",
+          "type": "int"
+        },
+        {
+          "id": "c_jpe6mqv6",
+          "name": "shipping_limit_ts",
+          "type": "datetime"
+        },
+        {
+          "id": "c_p7stsapg",
+          "name": "price",
+          "type": "decimal(10,2)",
+          "notNull": true
+        },
+        {
+          "id": "c_a2gr0uls",
+          "name": "freight_value",
+          "type": "decimal(10,2)",
+          "notNull": true
+        },
+        {
+          "id": "c_t2duij1s",
+          "name": "distance_km",
+          "type": "decimal(8,2)"
+        }
+      ],
+      "indexes": [
+        {
+          "id": "i_u16pwssy",
+          "columns": [
+            "c_dx621rg2",
+            "c_l28oo80g"
+          ],
+          "unique": true
+        }
+      ]
+    },
+    {
+      "id": "t_qtr7z57j",
+      "name": "fact_payments",
+      "x": 460,
+      "y": 49.96331134408005,
+      "columns": [
+        {
+          "id": "c_u74eepci",
+          "name": "payment_key",
+          "type": "int",
+          "pk": true,
+          "notNull": true
+        },
+        {
+          "id": "c_cy26fzxf",
+          "name": "order_key",
+          "type": "int",
+          "notNull": true
+        },
+        {
+          "id": "c_58h8or93",
+          "name": "payment_sequential",
+          "type": "tinyint",
+          "notNull": true
+        },
+        {
+          "id": "c_fpsmhlza",
+          "name": "payment_type",
+          "type": "varchar(12)",
+          "notNull": true
+        },
+        {
+          "id": "c_tpalwsc9",
+          "name": "payment_installments",
+          "type": "tinyint"
+        },
+        {
+          "id": "c_28djb2je",
+          "name": "payment_value",
+          "type": "decimal(10,2)",
+          "notNull": true
+        },
+        {
+          "id": "c_p63jf7uz",
+          "name": "is_voucher",
+          "type": "boolean"
+        }
+      ],
+      "indexes": [
+        {
+          "id": "i_dcypc7w2",
+          "columns": [
+            "c_cy26fzxf",
+            "c_58h8or93"
+          ],
+          "unique": true
+        }
+      ]
+    },
+    {
+      "id": "t_d4c5qmt7",
+      "name": "fact_reviews",
+      "x": 460,
+      "y": 289.96331134408007,
+      "columns": [
+        {
+          "id": "c_jesidfbh",
+          "name": "review_key",
+          "type": "int",
+          "pk": true,
+          "notNull": true
+        },
+        {
+          "id": "c_lk1ksgma",
+          "name": "review_id",
+          "type": "char(32)",
+          "notNull": true
+        },
+        {
+          "id": "c_ja0tgr7d",
+          "name": "order_key",
+          "type": "int",
+          "notNull": true
+        },
+        {
+          "id": "c_3pr4osy9",
+          "name": "creation_date_key",
+          "type": "int"
+        },
+        {
+          "id": "c_m3zwombe",
+          "name": "review_score",
+          "type": "tinyint",
+          "notNull": true
+        },
+        {
+          "id": "c_3z5fgznx",
+          "name": "comment_title",
+          "type": "varchar(50)"
+        },
+        {
+          "id": "c_sphy7vbo",
+          "name": "comment_message",
+          "type": "text"
+        },
+        {
+          "id": "c_c0jfd45y",
+          "name": "creation_ts",
+          "type": "datetime"
+        },
+        {
+          "id": "c_kikqfqj8",
+          "name": "answer_ts",
+          "type": "datetime"
+        },
+        {
+          "id": "c_9ti8lman",
+          "name": "response_hours",
+          "type": "decimal(8,2)"
+        },
+        {
+          "id": "c_rshsajdo",
+          "name": "has_comment",
+          "type": "boolean"
+        }
+      ],
+      "indexes": [
+        {
+          "id": "i_bakivt1x",
+          "columns": [
+            "c_lk1ksgma",
+            "c_ja0tgr7d"
+          ],
+          "unique": true
+        }
+      ]
+    },
+    {
+      "id": "t_z5ol9f0x",
+      "name": "dim_customer",
+      "x": 452.8440397657429,
+      "y": 768.3486760176288,
+      "columns": [
+        {
+          "id": "c_b46w03fs",
+          "name": "customer_key",
+          "type": "int",
+          "pk": true,
+          "notNull": true
+        },
+        {
+          "id": "c_s423v6yy",
+          "name": "customer_unique_id",
+          "type": "char(32)",
+          "unique": true,
+          "notNull": true
+        }
+      ]
+    },
+    {
+      "id": "t_ibemd4uw",
+      "name": "dim_geography",
+      "x": 742.8440397657429,
+      "y": 768.3486760176288,
+      "columns": [
+        {
+          "id": "c_wyra20st",
+          "name": "geography_key",
+          "type": "int",
+          "pk": true,
+          "notNull": true
+        },
+        {
+          "id": "c_xc0jcj0h",
+          "name": "zip_code_prefix",
+          "type": "char(5)",
+          "unique": true,
+          "notNull": true
+        },
+        {
+          "id": "c_09rnry1w",
+          "name": "city",
+          "type": "varchar(60)"
+        },
+        {
+          "id": "c_xcfj0kua",
+          "name": "state",
+          "type": "char(2)",
+          "notNull": true
+        },
+        {
+          "id": "c_cjyyyksq",
+          "name": "lat",
+          "type": "decimal(9,6)"
+        },
+        {
+          "id": "c_qe6h97aq",
+          "name": "lng",
+          "type": "decimal(9,6)"
+        },
+        {
+          "id": "c_38qjh8hu",
+          "name": "n_points",
+          "type": "smallint"
+        },
+        {
+          "id": "c_fs8e3s5z",
+          "name": "is_wide_spread",
+          "type": "boolean"
+        }
+      ]
+    },
+    {
+      "id": "t_i6raarqk",
+      "name": "dim_state",
+      "x": 1032.8440397657428,
+      "y": 768.3486760176288,
+      "columns": [
+        {
+          "id": "c_fml4a14e",
+          "name": "state_code",
+          "type": "char(2)",
+          "pk": true,
+          "notNull": true
+        },
+        {
+          "id": "c_7z6kno9v",
+          "name": "state_name",
+          "type": "varchar(30)",
+          "notNull": true
+        },
+        {
+          "id": "c_mpjbd4k7",
+          "name": "region",
+          "type": "varchar(15)",
+          "notNull": true
+        }
+      ]
+    },
+    {
+      "id": "t_ijsgn853",
+      "name": "dim_product",
+      "x": 1528.5137749692688,
+      "y": 39.94496701612007,
+      "columns": [
+        {
+          "id": "c_w67tzb0q",
+          "name": "product_key",
+          "type": "int",
+          "pk": true,
+          "notNull": true
+        },
+        {
+          "id": "c_1xkb7eqm",
+          "name": "product_id",
+          "type": "char(32)",
+          "unique": true,
+          "notNull": true
+        },
+        {
+          "id": "c_k09jxkuo",
+          "name": "category_english",
+          "type": "varchar(60)"
+        },
+        {
+          "id": "c_gfh6rh69",
+          "name": "category_portuguese",
+          "type": "varchar(60)"
+        },
+        {
+          "id": "c_qfgdmdij",
+          "name": "name_length",
+          "type": "smallint"
+        },
+        {
+          "id": "c_u50oosnm",
+          "name": "description_length",
+          "type": "smallint"
+        },
+        {
+          "id": "c_cj8esw5h",
+          "name": "photos_qty",
+          "type": "tinyint"
+        },
+        {
+          "id": "c_jioq845a",
+          "name": "weight_g",
+          "type": "int"
+        },
+        {
+          "id": "c_bz6rvao7",
+          "name": "length_cm",
+          "type": "smallint"
+        },
+        {
+          "id": "c_349idfsy",
+          "name": "height_cm",
+          "type": "smallint"
+        },
+        {
+          "id": "c_7zx1qtb2",
+          "name": "width_cm",
+          "type": "smallint"
+        },
+        {
+          "id": "c_i7xkejwz",
+          "name": "volume_cm3",
+          "type": "int"
+        },
+        {
+          "id": "c_ecsuniva",
+          "name": "density_g_cm3",
+          "type": "decimal(8,4)"
+        },
+        {
+          "id": "c_kq8x5rii",
+          "name": "has_listing_info",
+          "type": "boolean"
+        },
+        {
+          "id": "c_8zlarypj",
+          "name": "physical_issue",
+          "type": "varchar(20)"
+        }
+      ]
+    },
+    {
+      "id": "t_y7ibmpyh",
+      "name": "dim_seller",
+      "x": 1574.3119204685142,
+      "y": 464.5321192972286,
+      "columns": [
+        {
+          "id": "c_20sh8l3i",
+          "name": "seller_key",
+          "type": "int",
+          "pk": true,
+          "notNull": true
+        },
+        {
+          "id": "c_h1k8rgip",
+          "name": "seller_id",
+          "type": "char(32)",
+          "unique": true,
+          "notNull": true
+        },
+        {
+          "id": "c_x8foh9fb",
+          "name": "geography_key",
+          "type": "int"
+        }
+      ]
+    },
+    {
+      "id": "t_co65097l",
+      "name": "dim_date",
+      "x": 75.77980117128564,
+      "y": 55.68807953148574,
+      "columns": [
+        {
+          "id": "c_g70bxnnl",
+          "name": "date_key",
+          "type": "int",
+          "pk": true,
+          "notNull": true
+        },
+        {
+          "id": "c_gakm8e8h",
+          "name": "full_date",
+          "type": "date",
+          "unique": true,
+          "notNull": true
+        },
+        {
+          "id": "c_m33pbrn7",
+          "name": "year",
+          "type": "smallint",
+          "notNull": true
+        },
+        {
+          "id": "c_gn6bo31b",
+          "name": "quarter",
+          "type": "tinyint",
+          "notNull": true
+        },
+        {
+          "id": "c_bc7j06mj",
+          "name": "month",
+          "type": "tinyint",
+          "notNull": true
+        },
+        {
+          "id": "c_8wjzlja1",
+          "name": "month_name",
+          "type": "varchar(9)",
+          "notNull": true
+        },
+        {
+          "id": "c_6w7air88",
+          "name": "year_month",
+          "type": "char(7)",
+          "notNull": true
+        },
+        {
+          "id": "c_njpr7g20",
+          "name": "day_of_month",
+          "type": "tinyint",
+          "notNull": true
+        },
+        {
+          "id": "c_31vlln2c",
+          "name": "day_of_week",
+          "type": "tinyint",
+          "notNull": true
+        },
+        {
+          "id": "c_h1icbtl9",
+          "name": "day_name",
+          "type": "varchar(9)",
+          "notNull": true
+        },
+        {
+          "id": "c_59jddrzq",
+          "name": "is_weekend",
+          "type": "boolean",
+          "notNull": true
+        },
+        {
+          "id": "c_ipwy04xe",
+          "name": "is_national_holiday",
+          "type": "boolean",
+          "notNull": true
+        },
+        {
+          "id": "c_4kun0hii",
+          "name": "holiday_name",
+          "type": "varchar(80)"
+        }
+      ]
+    },
+    {
+      "id": "t_f5ulo9si",
+      "name": "ref_holidays",
+      "x": 88.66052959294846,
+      "y": 429.1192715783372,
+      "columns": [
+        {
+          "id": "c_3x9dr346",
+          "name": "holiday_key",
+          "type": "int",
+          "pk": true,
+          "notNull": true
+        },
+        {
+          "id": "c_bkeg9u7n",
+          "name": "date_key",
+          "type": "int",
+          "notNull": true
+        },
+        {
+          "id": "c_5qj18dvw",
+          "name": "jurisdiction",
+          "type": "varchar(30)",
+          "notNull": true
+        },
+        {
+          "id": "c_hnfhjvxh",
+          "name": "state_code",
+          "type": "char(2)"
+        },
+        {
+          "id": "c_alyglh2t",
+          "name": "holiday_name",
+          "type": "varchar(80)",
+          "notNull": true
+        },
+        {
+          "id": "c_cdotxdfz",
+          "name": "is_national",
+          "type": "boolean",
+          "notNull": true
+        }
+      ]
+    },
+    {
+      "id": "t_okl8lumo",
+      "name": "fact_seller_funnel",
+      "x": 1992.9541057335027,
+      "y": 45.66973520352577,
+      "columns": [
+        {
+          "id": "c_59nh0ha6",
+          "name": "funnel_key",
+          "type": "int",
+          "pk": true,
+          "notNull": true
+        },
+        {
+          "id": "c_p3o5qfat",
+          "name": "mql_id",
+          "type": "char(32)",
+          "unique": true,
+          "notNull": true
+        },
+        {
+          "id": "c_x6dwnsfk",
+          "name": "first_contact_date_key",
+          "type": "int",
+          "notNull": true
+        },
+        {
+          "id": "c_s7dr28he",
+          "name": "won_date_key",
+          "type": "int"
+        },
+        {
+          "id": "c_79rb7n6w",
+          "name": "seller_key",
+          "type": "int"
+        },
+        {
+          "id": "c_3f2ho43g",
+          "name": "origin",
+          "type": "varchar(20)"
+        },
+        {
+          "id": "c_hosnei06",
+          "name": "landing_page_id",
+          "type": "char(32)"
+        },
+        {
+          "id": "c_bu1b4evt",
+          "name": "business_segment",
+          "type": "varchar(40)"
+        },
+        {
+          "id": "c_wlpupxqp",
+          "name": "lead_type",
+          "type": "varchar(20)"
+        },
+        {
+          "id": "c_awri12qg",
+          "name": "lead_behaviour_profile",
+          "type": "varchar(20)"
+        },
+        {
+          "id": "c_rdepdpsb",
+          "name": "business_type",
+          "type": "varchar(15)"
+        },
+        {
+          "id": "c_wc01sbsn",
+          "name": "has_company",
+          "type": "boolean"
+        },
+        {
+          "id": "c_8e4903g9",
+          "name": "has_gtin",
+          "type": "boolean"
+        },
+        {
+          "id": "c_r86f27cm",
+          "name": "sdr_id",
+          "type": "char(32)"
+        },
+        {
+          "id": "c_1f6j3fs7",
+          "name": "sr_id",
+          "type": "char(32)"
+        },
+        {
+          "id": "c_hjslbgf7",
+          "name": "is_converted",
+          "type": "boolean",
+          "notNull": true
+        },
+        {
+          "id": "c_y6g2etwm",
+          "name": "days_to_convert",
+          "type": "smallint"
+        },
+        {
+          "id": "c_5tu5d9wo",
+          "name": "declared_monthly_revenue",
+          "type": "decimal(12,2)"
+        },
+        {
+          "id": "c_2j9um1pg",
+          "name": "declared_product_catalog_size",
+          "type": "smallint"
+        },
+        {
+          "id": "c_0b3jx9vx",
+          "name": "has_temporal_anomaly",
+          "type": "boolean"
+        }
+      ]
+    }
+  ],
+  "refs": [
+    {
+      "id": "r_3glkb62z",
+      "from": {
+        "table": "t_lfxctncs",
+        "columns": [
+          "c_fel3guxn"
+        ],
+        "cardinality": "1..*"
+      },
+      "to": {
+        "table": "t_z5ol9f0x",
+        "columns": [
+          "c_b46w03fs"
+        ],
+        "cardinality": "1"
+      }
+    },
+    {
+      "id": "r_a40q0qid",
+      "from": {
+        "table": "t_lfxctncs",
+        "columns": [
+          "c_tcchyplv"
+        ],
+        "cardinality": "0..*"
+      },
+      "to": {
+        "table": "t_ibemd4uw",
+        "columns": [
+          "c_wyra20st"
+        ],
+        "cardinality": "1"
+      }
+    },
+    {
+      "id": "r_ibm0z4zj",
+      "from": {
+        "table": "t_lfxctncs",
+        "columns": [
+          "c_qk2zius5"
+        ],
+        "cardinality": "0..*"
+      },
+      "to": {
+        "table": "t_co65097l",
+        "columns": [
+          "c_g70bxnnl"
+        ],
+        "cardinality": "1"
+      }
+    },
+    {
+      "id": "r_tp2sjx8h",
+      "from": {
+        "table": "t_lfxctncs",
+        "columns": [
+          "c_0k9ep1fr"
+        ],
+        "cardinality": "0..*"
+      },
+      "to": {
+        "table": "t_co65097l",
+        "columns": [
+          "c_g70bxnnl"
+        ],
+        "cardinality": "1"
+      }
+    },
+    {
+      "id": "r_5aji080l",
+      "from": {
+        "table": "t_lfxctncs",
+        "columns": [
+          "c_by1u5lzv"
+        ],
+        "cardinality": "0..*"
+      },
+      "to": {
+        "table": "t_co65097l",
+        "columns": [
+          "c_g70bxnnl"
+        ],
+        "cardinality": "1"
+      }
+    },
+    {
+      "id": "r_5li6wyx9",
+      "from": {
+        "table": "t_8q798nhi",
+        "columns": [
+          "c_dx621rg2"
+        ],
+        "cardinality": "1..*"
+      },
+      "to": {
+        "table": "t_lfxctncs",
+        "columns": [
+          "c_bpcdp3ei"
+        ],
+        "cardinality": "1"
+      }
+    },
+    {
+      "id": "r_q4z4p0ul",
+      "from": {
+        "table": "t_8q798nhi",
+        "columns": [
+          "c_ef63f39x"
+        ],
+        "cardinality": "0..*"
+      },
+      "to": {
+        "table": "t_ijsgn853",
+        "columns": [
+          "c_w67tzb0q"
+        ],
+        "cardinality": "1"
+      }
+    },
+    {
+      "id": "r_hwc6fad7",
+      "from": {
+        "table": "t_8q798nhi",
+        "columns": [
+          "c_mtea8xs7"
+        ],
+        "cardinality": "0..*"
+      },
+      "to": {
+        "table": "t_y7ibmpyh",
+        "columns": [
+          "c_20sh8l3i"
+        ],
+        "cardinality": "1"
+      }
+    },
+    {
+      "id": "r_mfbbywz0",
+      "from": {
+        "table": "t_8q798nhi",
+        "columns": [
+          "c_p53hjkiv"
+        ],
+        "cardinality": "0..*"
+      },
+      "to": {
+        "table": "t_co65097l",
+        "columns": [
+          "c_g70bxnnl"
+        ],
+        "cardinality": "1"
+      }
+    },
+    {
+      "id": "r_cvn336c5",
+      "from": {
+        "table": "t_qtr7z57j",
+        "columns": [
+          "c_cy26fzxf"
+        ],
+        "cardinality": "1..*"
+      },
+      "to": {
+        "table": "t_lfxctncs",
+        "columns": [
+          "c_bpcdp3ei"
+        ],
+        "cardinality": "1"
+      }
+    },
+    {
+      "id": "r_67dheb43",
+      "from": {
+        "table": "t_d4c5qmt7",
+        "columns": [
+          "c_ja0tgr7d"
+        ],
+        "cardinality": "0..*"
+      },
+      "to": {
+        "table": "t_lfxctncs",
+        "columns": [
+          "c_bpcdp3ei"
+        ],
+        "cardinality": "1"
+      }
+    },
+    {
+      "id": "r_w3wkdd1h",
+      "from": {
+        "table": "t_d4c5qmt7",
+        "columns": [
+          "c_3pr4osy9"
+        ],
+        "cardinality": "0..*"
+      },
+      "to": {
+        "table": "t_co65097l",
+        "columns": [
+          "c_g70bxnnl"
+        ],
+        "cardinality": "1"
+      }
+    },
+    {
+      "id": "r_lpajkznl",
+      "from": {
+        "table": "t_y7ibmpyh",
+        "columns": [
+          "c_x8foh9fb"
+        ],
+        "cardinality": "0..*"
+      },
+      "to": {
+        "table": "t_ibemd4uw",
+        "columns": [
+          "c_wyra20st"
+        ],
+        "cardinality": "1"
+      }
+    },
+    {
+      "id": "r_8s4wbop1",
+      "from": {
+        "table": "t_ibemd4uw",
+        "columns": [
+          "c_xcfj0kua"
+        ],
+        "cardinality": "0..*"
+      },
+      "to": {
+        "table": "t_i6raarqk",
+        "columns": [
+          "c_fml4a14e"
+        ],
+        "cardinality": "1"
+      }
+    },
+    {
+      "id": "r_ah19arr2",
+      "from": {
+        "table": "t_f5ulo9si",
+        "columns": [
+          "c_bkeg9u7n"
+        ],
+        "cardinality": "0..*"
+      },
+      "to": {
+        "table": "t_co65097l",
+        "columns": [
+          "c_g70bxnnl"
+        ],
+        "cardinality": "1"
+      }
+    },
+    {
+      "id": "r_grm3j7kh",
+      "from": {
+        "table": "t_f5ulo9si",
+        "columns": [
+          "c_hnfhjvxh"
+        ],
+        "cardinality": "0..*"
+      },
+      "to": {
+        "table": "t_i6raarqk",
+        "columns": [
+          "c_fml4a14e"
+        ],
+        "cardinality": "1"
+      }
+    },
+    {
+      "id": "r_zrdwc2z2",
+      "from": {
+        "table": "t_okl8lumo",
+        "columns": [
+          "c_x6dwnsfk"
+        ],
+        "cardinality": "0..*"
+      },
+      "to": {
+        "table": "t_co65097l",
+        "columns": [
+          "c_g70bxnnl"
+        ],
+        "cardinality": "1"
+      }
+    },
+    {
+      "id": "r_wmoo6d5a",
+      "from": {
+        "table": "t_okl8lumo",
+        "columns": [
+          "c_s7dr28he"
+        ],
+        "cardinality": "0..*"
+      },
+      "to": {
+        "table": "t_co65097l",
+        "columns": [
+          "c_g70bxnnl"
+        ],
+        "cardinality": "1"
+      }
+    },
+    {
+      "id": "r_hj6sn5iq",
+      "from": {
+        "table": "t_okl8lumo",
+        "columns": [
+          "c_79rb7n6w"
+        ],
+        "cardinality": "0..*"
+      },
+      "to": {
+        "table": "t_y7ibmpyh",
+        "columns": [
+          "c_20sh8l3i"
+        ],
+        "cardinality": "1"
+      }
+    }
+  ],
+  "groups": [
+    {
+      "id": "g_l680r4a5",
+      "name": "Calendar & Holidays",
+      "color": "#64748b",
+      "x": 50.091721639799886,
+      "y": -4.293576140554276,
+      "w": 320,
+      "h": 650
+    },
+    {
+      "id": "g_wsjvm0q7",
+      "name": "Sales Facts",
+      "color": "#3b82f6",
+      "x": 420,
+      "y": -20.036688655919953,
+      "w": 1018.7889398886683,
+      "h": 630
+    },
+    {
+      "id": "g_wjm4e21g",
+      "name": "Product & Seller",
+      "color": "#22c55e",
+      "x": 1509.98165567204,
+      "y": -18.605496609068528,
+      "w": 337.1743045622171,
+      "h": 628
+    },
+    {
+      "id": "g_67a0r2gg",
+      "name": "Seller Funnel",
+      "color": "#f59e0b",
+      "x": 1964.4036421083142,
+      "y": -10.018344327959976,
+      "w": 395.85317848312553,
+      "h": 586
+    },
+    {
+      "id": "g_8zhe0sgm",
+      "name": "Customer & Geography",
+      "color": "#a855f7",
+      "x": 412.8440397657429,
+      "y": 698.3486760176288,
+      "w": 900,
+      "h": 322
+    }
+  ],
+  "view": {
+    "x": -143.72914451314114,
+    "y": 52.39057953749051,
+    "zoom": 0.6987182483301012
+  }
+}
