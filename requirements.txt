@@ -16,3 +16,7 @@ nltk
 jupyter
 nbstripout
 nbmerge
+flaml[automl]
+imbalanced-learn
+joblib
+leia-br
