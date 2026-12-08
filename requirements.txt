@@ -16,6 +16,7 @@ nltk
 jupyter
 nbstripout
 nbmerge
+geopandas
 flaml[automl]
 imbalanced-learn
 joblib
