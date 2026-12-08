@@ -17,3 +17,7 @@ jupyter
 nbstripout
 nbmerge
 geopandas
+flaml[automl]
+imbalanced-learn
+joblib
+leia-br
